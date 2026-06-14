@@ -1,0 +1,17 @@
+Ejemplo de JSON para reportar una incidencia ciudadana
+======================================================
+
+Se envió una petición POST a http://localhost:3000/incidencia con el siguiente JSON:
+
+{
+  "tipo": "Iluminación pública",
+  "descripcion": "La comunidad reporta que una lámpara del parque no funciona desde hace varios días."
+}
+
+El servidor respondió con:
+
+{
+  "mensaje": "Incidencia registrada",
+  "tipo": "Iluminación pública",
+  "descripcion": "La comunidad reporta que una lámpara del parque no funciona desde hace varios días."
+}

@@ -1,0 +1,24 @@
+Prueba de la ruta POST /registro
+================================
+
+Se envió una petición POST a http://localhost:3000/registro con el siguiente JSON:
+
+{
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+El servidor respondió con:
+
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+Explicación:
+El servidor recibe los datos enviados en formato JSON gracias al middleware
+express.json(), que permite leer el cuerpo de la petición a través de req.body.
+Luego extrae los campos "nombre" y "mensaje" y los devuelve en la respuesta
+junto con el campo "estado" que confirma que los datos fueron recibidos
+correctamente.

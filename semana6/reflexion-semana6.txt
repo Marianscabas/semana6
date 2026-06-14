@@ -1,0 +1,27 @@
+Reflexión - Semana 6
+====================
+
+¿Por qué es importante que las plataformas tecnológicas puedan recibir
+reportes o información enviada por los ciudadanos de forma estructurada?
+
+Que las plataformas tecnológicas puedan recibir información de los ciudadanos
+de manera estructurada es fundamental para construir comunidades más organizadas
+y participativas. Cuando los datos llegan en un formato claro como JSON, es
+mucho más fácil procesarlos, almacenarlos y darles seguimiento sin perder
+información en el camino.
+
+En contextos como el colombiano, donde muchas comunidades enfrentan problemas
+de infraestructura, seguridad o servicios públicos, contar con un canal digital
+organizado permite que los reportes lleguen directamente a quien puede
+solucionarlos, sin intermediarios ni demoras. Esto reduce errores y malentendidos
+que ocurren cuando la información se recibe de forma desordenada o verbal.
+
+Además, recibir datos estructurados facilita generar estadísticas y análisis
+que ayudan a las autoridades o entidades comunitarias a priorizar problemas
+y tomar decisiones basadas en evidencia real. No es lo mismo recibir cien
+mensajes de texto dispersos que cien registros organizados por tipo de incidencia.
+
+Finalmente, este tipo de tecnología promueve la participación ciudadana activa,
+ya que hace que reportar un problema sea sencillo y accesible desde cualquier
+dispositivo. La programación, en ese sentido, se convierte en una herramienta
+de construcción de paz y convivencia.
